@@ -1,3 +1,9 @@
+## [2.0.18](https://github.com/rvagg/ssbl/compare/v2.0.17...v2.0.18) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#26](https://github.com/rvagg/ssbl/issues/26)) ([3ad5d57](https://github.com/rvagg/ssbl/commit/3ad5d5720e41c6516f46aae77ee7cab6209b9107))
+
 ## [2.0.17](https://github.com/rvagg/ssbl/compare/v2.0.16...v2.0.17) (2026-11-02)
 
 ### Trivial Changes
